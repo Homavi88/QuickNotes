@@ -4,6 +4,8 @@
 > Стек: Tauri 2 + React + TypeScript + Tailwind CSS
 > Платформа: Windows 10/11
 
+**AI / source handoff:** see **[HANDOFF.md](./HANDOFF.md)** (stack, Windows build, data layout, feature markers, what not to break). Release asset: `QuickNotes-v*-source-handoff.zip` (source only — not the portable WebView2 zip).
+
 ## Download for Windows
 
 Ready-to-run builds (no Node or Rust required):
